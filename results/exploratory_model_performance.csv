@@ -1,0 +1,15 @@
+evaluation,model,n_pos,n,roc_auc,pr_auc,baseline_pr,new_genes_in_top100,expected_by_chance_top100,new_genes_in_top500,expected_by_chance_top500,new_genes_in_top1000,expected_by_chance_top1000,roc_auc_brand_new_disease_genes,n_brand_new
+5-fold CV (2022 labels),logistic_regression,969,19299,0.9576226355819267,0.48743121265467027,0.050209855432923986,,,,,,,,
+5-fold CV (2022 labels),random_forest,969,19299,0.9567628113639576,0.48523299195859537,0.050209855432923986,,,,,,,,
+5-fold CV (2022 labels),lightgbm,969,19299,0.9537215604075495,0.47599121548041473,0.050209855432923986,,,,,,,,
+"Time split: trained Feb-2022, tested on 2026 new ataxia genes",logistic_regression,215,18330,0.7947798625063387,0.06441087479001435,0.011729405346426624,13.0,1.2,53.0,5.9,77.0,11.7,0.717009253367415,89.0
+"Time split: trained Feb-2022, tested on 2026 new ataxia genes",random_forest,215,18330,0.7546303012407807,0.06608995834531882,0.011729405346426624,14.0,1.2,52.0,5.9,76.0,11.7,0.5931637928963219,89.0
+"Time split: trained Feb-2022, tested on 2026 new ataxia genes",lightgbm,215,18330,0.755685959855959,0.0630659529954209,0.011729405346426624,14.0,1.2,51.0,5.9,77.0,11.7,0.6002380965298515,89.0
+"Time split, biology-only model, genes with NO known disease in 2022",logistic_regression,89,14586,0.7232957148050003,0.017625476620866578,0.0061017413958590425,3.0,0.6,16.0,3.1,24.0,6.1,,
+"Time split, biology-only model, genes with NO known disease in 2022",random_forest,89,14586,0.7362662402837317,0.020197899009293942,0.0061017413958590425,5.0,0.6,14.0,3.1,26.0,6.1,,
+"Time split, biology-only model, genes with NO known disease in 2022",lightgbm,89,14586,0.7407243497879841,0.018909703343690826,0.0061017413958590425,3.0,0.6,15.0,3.1,27.0,6.1,,
+Time split: single-feature baseline,known_neuro_disease_gene,215,18330,0.7059741060023494,0.029786371514476873,0.011729405346426624,,,,,,,,
+Time split: single-feature baseline,expr_cerebellum_log2tpm,215,18330,0.663589855509696,0.019514891417350744,0.011729405346426624,,,,,,,,
+Time split: single-feature baseline,ppi_frac_ataxia_neighbors,215,18330,0.5712088786756446,0.01363075644092244,0.011729405346426624,,,,,,,,
+Time split: single-feature baseline,go_max_ataxia_enrichment,215,18330,0.6904588899087869,0.03468998668302162,0.011729405346426624,,,,,,,,
+Time split: single-feature baseline,loeuf,215,18330,0.6696137724743081,0.02320368829392462,0.011729405346426624,,,,,,,,

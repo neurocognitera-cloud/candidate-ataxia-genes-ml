@@ -1,0 +1,71 @@
+list,gene,gene_name,consensus_percentile,biology_only_percentile,expr_cerebellum_log2tpm,loeuf,literature_category,note,example_pmids
+A,NDUFC2,NADH:ubiquinone oxidoreductase subunit C2,0.9869,0.9766,6.507,0.964,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+A,ACAD9,acyl-CoA dehydrogenase family member 9,0.9848,0.9834,4.998,0.884,supporting,ACAD9 mitochondrial encephalomyopathy case (2026),42370067
+A,GFM1,G elongation factor mitochondrial 1,0.9746,0.9637,5.49,0.829,indirect,Combined OXPHOS deficiency case reports,38204316
+A,SDHC,succinate dehydrogenase complex subunit C,0.9742,0.9765,4.084,0.892,indirect,Complex II deficiency case report,23322652
+A,ABCD3,ATP binding cassette subfamily D member 3,0.974,0.9779,3.969,0.484,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",34074205;40033734;40660131
+A,PIGF,phosphatidylinositol glycan anchor biosynthesis class F,0.9735,0.9628,2.138,0.865,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+A,PIGM,phosphatidylinositol glycan anchor biosynthesis class M,0.9735,0.9697,2.646,0.975,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+A,PIGC,phosphatidylinositol glycan anchor biosynthesis class C,0.9718,0.9625,3.226,0.996,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+A,GRIA4,glutamate ionotropic receptor AMPA type subunit 4,0.9714,0.9709,5.716,0.412,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",41057875;7705845;7959739
+A,UQCRC1,ubiquinol-cytochrome c reductase core protein 1,0.9704,0.9768,7.313,0.763,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",42204920
+A,ABCD4,ATP binding cassette subfamily D member 4,0.9702,0.9692,5.482,0.772,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",16223892
+A,CNTN2,contactin 2,0.9694,0.9609,5.653,0.542,indirect,Cerebellar development role (mouse),39604780
+A,PIGH,phosphatidylinositol glycan anchor biosynthesis class H,0.969,0.9584,4.981,1.778,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+A,SYP,synaptophysin,0.9681,0.9601,8.51,,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",41324815;37240356;29204194
+A,GFM2,GTP dependent ribosome recycling factor mitochondrial GFM2,0.968,0.9557,4.358,1.066,indirect,Leigh syndrome case (Leigh often includes ataxia),26016410
+A,RIMS1,regulating synaptic membrane exocytosis 1,0.968,0.9508,6.271,0.496,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",41345547
+A,HPCA,hippocalcin,0.9677,0.9551,6.215,0.557,indirect,Known dystonia gene (DYT2); ataxia not reported in titles,33564903
+A,GAD1,glutamate decarboxylase 1,0.9676,0.9636,5.033,0.569,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",41131413;35812739;24448211
+A,UNC80,unc-80 subunit of NALCN channel complex,0.9672,0.9537,5.639,0.48,supporting,NALCN/UNC80 disorders review mentions ataxia,40048676
+A,SLC12A5,solute carrier family 12 member 5,0.9668,0.9608,7.698,0.225,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+A,IFT122,intraflagellar transport 122,0.9667,0.9618,4.739,0.811,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+A,PIGU,phosphatidylinositol glycan anchor biosynthesis class U,0.966,0.9603,4.422,0.675,indirect,Movement disorders in epileptic encephalopathies cohort,42407302
+A,ALDH6A1,aldehyde dehydrogenase 6 family member A1,0.9655,0.9579,4.713,0.835,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",26850065
+A,GABRA3,gamma-aminobutyric acid type A receptor subunit alpha3,0.9654,0.9562,1.513,,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",10745042;7573172
+A,MMAB,metabolism of cobalamin associated B,0.9654,0.964,3.478,0.874,indirect,Methylmalonic aciduria gene; neurological features,38034150
+A,SCN2B,sodium voltage-gated channel beta subunit 2,0.9651,0.9486,6.527,1.15,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",42795812
+A,SLC6A17,solute carrier family 6 member 17,0.965,0.9092,6.318,0.451,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+A,COX18,cytochrome c oxidase assembly factor COX18,0.9649,0.9512,2.864,1.682,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",28330871
+A,KIF5C,kinesin family member 5C,0.9647,0.9584,8.127,0.249,supporting,KIF5C neurodevelopmental disorder with neuroradiologic findings (2026),42146894
+A,ETFB,electron transfer flavoprotein subunit beta,0.9645,0.9662,4.472,1.1,indirect,Late-onset MADD (riboflavin-responsive metabolic disease) review,35309592
+B,ATP5PB,ATP synthase peripheral stalk-membrane subunit b,0.6934,0.9881,6.036,0.857,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,LONP2,"lon peptidase 2, peroxisomal",0.697,0.9819,4.907,0.906,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",29167332
+B,OXA1L,OXA1L mitochondrial inner membrane insertase,0.7096,0.9764,5.663,1.022,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,GPM6A,glycoprotein M6A,0.7386,0.9756,8.449,0.362,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",24917275
+B,ATP5PD,ATP synthase peripheral stalk subunit d,0.7069,0.9725,7.912,0.873,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,NDUFAF7,NADH:ubiquinone oxidoreductase complex assembly factor 7,0.7111,0.97,4.167,1.342,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,TMEM17,transmembrane protein 17,0.7238,0.9692,2.03,1.295,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,ATP5ME,ATP synthase membrane subunit e,0.716,0.9689,7.635,1.607,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,ECSIT,ECSIT signaling integrator,0.7087,0.9676,6.034,1.033,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,DMAC1,distal membrane arm assembly component 1,0.7118,0.9674,4.933,1.842,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,KCNC4,potassium voltage-gated channel subfamily C member 4,0.7059,0.9673,3.017,0.804,indirect,"Close relative (paralog) of KCNC3, the SCA13 gene; no direct ataxia report found",20712895
+B,ATP5F1C,ATP synthase F1 subunit gamma,0.651,0.9664,7.012,0.783,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,CLU,clusterin,0.7025,0.9658,10.004,0.716,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",40631452;23051594;30713657
+B,STOML2,stomatin like 2,0.6997,0.9654,6.23,0.664,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,BSN,bassoon presynaptic cytomatrix protein,0.7334,0.9652,6.002,0.271,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",21700703;28566160;15152021
+B,SLC4A8,solute carrier family 4 member 8,0.713,0.9651,4.541,0.462,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,MAP1A,microtubule associated protein 1A,0.7078,0.9649,7.074,0.277,supporting,Map1a mutations cause Purkinje cell degeneration in mice,25788676
+B,SLC17A7,solute carrier family 17 member 7,0.7316,0.9627,9.076,0.375,indirect,VGLUT1 synapse deficits in a Friedreich ataxia mouse model,29259026
+B,PPFIA2,PPFI scaffold protein A2,0.7458,0.9622,3.346,0.362,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,TERF2,telomeric repeat binding factor 2,0.711,0.9622,4.853,0.444,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",18931659;25908860
+B,TMEM135,transmembrane protein 135,0.715,0.9622,2.716,0.743,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,AMIGO1,adhesion molecule with Ig like domain 1,0.7367,0.962,5.488,0.099,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,MAP2,microtubule associated protein 2,0.7423,0.9618,6.558,0.134,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",28236115;32757690;25499864
+B,MBP,myelin basic protein,0.6501,0.9596,7.63,0.677,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",35018831;29058121;37751662
+B,ABCD2,ATP binding cassette subfamily D member 2,0.7265,0.9594,3.444,0.714,supporting,Abcd2 knockout mice develop late-onset ataxia,16223892
+B,NDUFS5,NADH:ubiquinone oxidoreductase subunit S5,0.6571,0.9594,8.755,1.092,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,NDUFV3,NADH:ubiquinone oxidoreductase subunit V3,0.6081,0.9591,4.126,1.458,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,ATP5MF,ATP synthase membrane subunit f,0.6817,0.9589,6.64,1.222,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,CEP131,centrosomal protein 131,0.6699,0.9588,4.42,1.031,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",30695697
+B,PTK2B,protein tyrosine kinase 2 beta,0.5091,0.9588,7.825,0.562,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,EEF1E1,eukaryotic translation elongation factor 1 epsilon 1,0.676,0.9585,4.248,1.35,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,PDK2,pyruvate dehydrogenase kinase 2,0.7106,0.9583,7.229,0.92,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",16014356;15546863
+B,MTG2,mitochondrial ribosome associated GTPase 2,0.5597,0.9581,4.973,1.065,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,GRIK5,glutamate ionotropic receptor kainate type subunit 5,0.7135,0.9574,5.946,0.592,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,UNC13B,unc-13 homolog B,0.6771,0.9572,3.988,0.734,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",29770609
+B,ATP6V1H,ATPase H+ transporting V1 subunit H,0.6465,0.9571,5.897,0.819,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,SLC25A14,solute carrier family 25 member 14,0.6346,0.9568,4.253,,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",42467109
+B,TRIM46,tripartite motif containing 46,0.727,0.956,5.531,0.354,indirect,"Target of autoantibodies in paraneoplastic cerebellar ataxia (immune, not genetic)",34921120;34489848
+B,CPLX2,complexin 2,0.7046,0.9557,9.173,0.683,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+B,SCLY,selenocysteine lyase,0.5201,0.9556,3.996,1.044,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,

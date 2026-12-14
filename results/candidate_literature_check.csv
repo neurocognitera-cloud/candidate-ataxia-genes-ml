@@ -1,0 +1,71 @@
+gene,pubmed_hits,literature_category,note,example_pmids
+NDUFC2,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+ACAD9,3,supporting,ACAD9 mitochondrial encephalomyopathy case (2026),42370067
+GFM1,3,indirect,Combined OXPHOS deficiency case reports,38204316
+SDHC,2,indirect,Complex II deficiency case report,23322652
+ABCD3,3,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",34074205;40033734;40660131
+PIGF,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+PIGM,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+PIGC,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+GRIA4,5,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",41057875;7705845;7959739
+UQCRC1,1,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",42204920
+ABCD4,1,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",16223892
+CNTN2,6,indirect,Cerebellar development role (mouse),39604780
+PIGH,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+SYP,25,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",41324815;37240356;29204194
+GFM2,1,indirect,Leigh syndrome case (Leigh often includes ataxia),26016410
+RIMS1,1,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",41345547
+HPCA,3,indirect,Known dystonia gene (DYT2); ataxia not reported in titles,33564903
+GAD1,8,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",41131413;35812739;24448211
+UNC80,2,supporting,NALCN/UNC80 disorders review mentions ataxia,40048676
+SLC12A5,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+IFT122,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+PIGU,3,indirect,Movement disorders in epileptic encephalopathies cohort,42407302
+ALDH6A1,1,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",26850065
+GABRA3,2,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",10745042;7573172
+MMAB,2,indirect,Methylmalonic aciduria gene; neurological features,38034150
+SCN2B,1,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",42795812
+SLC6A17,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+COX18,1,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",28330871
+KIF5C,4,supporting,KIF5C neurodevelopmental disorder with neuroradiologic findings (2026),42146894
+ETFB,2,indirect,Late-onset MADD (riboflavin-responsive metabolic disease) review,35309592
+ATP5PB,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+LONP2,1,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",29167332
+OXA1L,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+GPM6A,1,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",24917275
+ATP5PD,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+NDUFAF7,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+TMEM17,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+ATP5ME,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+ECSIT,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+DMAC1,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+KCNC4,1,indirect,"Close relative (paralog) of KCNC3, the SCA13 gene; no direct ataxia report found",20712895
+ATP5F1C,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+CLU,5,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",40631452;23051594;30713657
+STOML2,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+BSN,7,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",21700703;28566160;15152021
+SLC4A8,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+MAP1A,8,supporting,Map1a mutations cause Purkinje cell degeneration in mice,25788676
+SLC17A7,4,indirect,VGLUT1 synapse deficits in a Friedreich ataxia mouse model,29259026
+PPFIA2,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+TERF2,2,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",18931659;25908860
+TMEM135,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+AMIGO1,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+MAP2,105,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",28236115;32757690;25499864
+MBP,164,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",35018831;29058121;37751662
+ABCD2,8,supporting,Abcd2 knockout mice develop late-onset ataxia,16223892
+NDUFS5,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+NDUFV3,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+ATP5MF,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+CEP131,1,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",30695697
+PTK2B,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+EEF1E1,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+PDK2,2,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",16014356;15546863
+MTG2,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+GRIK5,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+UNC13B,1,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",29770609
+ATP6V1H,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+SLC25A14,1,unclear,"Hits are keyword overlaps (e.g. marker use, other diseases); no direct gene-ataxia report seen in top titles",42467109
+TRIM46,4,indirect,"Target of autoantibodies in paraneoplastic cerebellar ataxia (immune, not genetic)",34921120;34489848
+CPLX2,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
+SCLY,0,none_found,No PubMed title/abstract links this gene to ataxia or the cerebellum,
